@@ -21,6 +21,7 @@ Contributions are welcomed. Add or update links through pull requests.
 - [DanceEvents](https://dance-events.info) - A portal for partner dance events, especially online and regional ones per city during these times.
 - [iDanceSocial](https://www.idancesocial.com/) - A platform made for the dancer in you!
 - [MapDance](https://mapdance.com/) - Dance network: where to dance tonight? How to learn?
+- [NY Latin Dance Directory](https://dance-directory.com/) - Salsa and bachata socials, classes and workshops across New York City and Long Island, with a free read-only MCP server for AI assistants
 - [salsero](https://www.salsero.es/) - Find events in Spain
 
 ## Tools
